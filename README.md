@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة komanawa_kendall_stats للغة APL
 
 مكتبة komanawa للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `komanawa`.
